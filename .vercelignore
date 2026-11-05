@@ -1,0 +1,6 @@
+src
+.claude
+*.md
+.env*
+.vercel
+vercel.json.bak
