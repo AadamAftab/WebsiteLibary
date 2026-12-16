@@ -1,140 +1,735 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Library &amp; Information Centre – IIIT Bangalore</title><meta name="description" content="Library &amp; Information Centre, IIIT Bangalore"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/></head>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Library &amp; Information Centre – IIIT Bangalore</title>
+  <meta name="description" content="Library &amp; Information Centre, IIIT Bangalore" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
 <body class="home">
-<a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/></symbol>
-  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
-  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
-  <symbol id="i-news" viewBox="0 0 24 24"><path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM19 8h2v10a2 2 0 0 1-2 2M8 8h8M8 12h8M8 16h5"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.5.6 4 2.5 4 5"/></symbol>
-  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
-  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></symbol>
-  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M13 16V8M18 16v-3"/></symbol>
-  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 7h5v6a4 4 0 0 1-4 4M14 7h5v6a4 4 0 0 1-4 4"/></symbol>
-  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M15 10h3M15 14h3"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
-  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
-  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-</svg>
-<div class="bg-blobs" aria-hidden="true"></div>
-<div class="topbar"><div class="wrap">
-  <div class="tb-l"><a href="tel:+918041407777"><svg class="i"><use href="#i-phone"/></svg>+91 80 4140 7777</a><a href="mailto:library@iiitb.ac.in"><svg class="i"><use href="#i-mail"/></svg>library@iiitb.ac.in</a></div>
-  <div class="tb-r"><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDLI</a><a href="https://www.iiitb.ac.in/" target="_blank" rel="noopener">IIITB Website <svg class="i"><use href="#i-ext"/></svg></a></div>
-</div></div>
-<header class="site glass"><div class="wrap nav-wrap">
-  <a href="index.html" class="brand" aria-label="IIIT Bangalore Library – home"><div class="brand-mark">IIITB</div><div class="brand-text"><strong>Library &amp; Information Centre</strong><span>International Institute of Information Technology Bangalore</span></div></a>
-  <nav aria-label="Main"><ul class="nav-menu" id="navMenu"><li><a href="index.html">Home</a></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">About<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-3"><div class="mega-col"><h3>The Library</h3><a class="tile" href="pages/about-story.html"><span class="tico"><svg class="i"><use href="#i-book"/></svg></span><span><b>About the Library</b><small>Our story, hours and contact</small></span></a><a class="tile" href="pages/about-mission.html"><span class="tico"><svg class="i"><use href="#i-globe"/></svg></span><span><b>Mission & Vision</b><small>Motto and collection policy</small></span></a><a class="tile" href="pages/team.html"><span class="tico"><svg class="i"><use href="#i-users"/></svg></span><span><b>Library Team</b><small>Staff and responsibilities</small></span></a></div><div class="mega-col"><h3>Policies</h3><a class="tile" href="pages/rules.html"><span class="tico"><svg class="i"><use href="#i-list"/></svg></span><span><b>Library Rules</b><small>Code of conduct</small></span></a><a class="tile" href="pages/lending.html"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><b>Lending Policy</b><small>Limits, loan period, fines</small></span></a><a class="tile" href="pages/membership.html"><span class="tico"><svg class="i"><use href="#i-id"/></svg></span><span><b>Membership</b><small>Students, alumni, external</small></span></a></div><div class="mega-col"><h3>Stay informed</h3><a class="tile" href="pages/events.html"><span class="tico"><svg class="i"><use href="#i-cal"/></svg></span><span><b>News & Events</b><small>Announcements and workshops</small></span></a><a class="tile" href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-user"/></svg></span><span><b>Patron Instructions</b><small>Using the OPAC (Koha)</small></span></a><a class="tile" href="pages/newsletter.html"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><b>The Research Compass</b><small>Library newsletter</small></span></a></div></div></div></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">Resources<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-3"><div class="mega-col"><h3>Catalogue & Print</h3><a class="tile" href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-search"/></svg></span><span><b>OPAC Catalogue</b><small>Search the print collection</small></span></a><a class="tile" href="pages/magazines.html"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><b>Print Magazines</b><small>24 subscribed titles</small></span></a><a class="tile" href="pages/remote.html"><span class="tico"><svg class="i"><use href="#i-lock"/></svg></span><span><b>Remote Access</b><small>VPN and Shibboleth</small></span></a></div><div class="mega-col"><h3>Subscribed E-Resources</h3><a class="tile" href="https://dl.acm.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-chip"/></svg></span><span><b>ACM Digital Library</b><small>Computing journals</small></span></a><a class="tile" href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-bolt"/></svg></span><span><b>IEEE Xplore</b><small>CS & ECE journals</small></span></a><a class="tile" href="https://www.jstor.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><b>JSTOR</b><small>Humanities & sciences</small></span></a></div><div class="mega-col"><h3>More Databases</h3><a class="tile" href="https://iopscience.iop.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-flask"/></svg></span><span><b>IOP & APS Journals</b><small>Physics</small></span></a><a class="tile" href="https://link.springer.com/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-book"/></svg></span><span><b>Springer CS & LNCS</b><small>eBooks and proceedings</small></span></a><a class="tile" href="pages/eresources.html"><span class="tico"><svg class="i"><use href="#i-archive"/></svg></span><span><b>All E-Resources</b><small>Complete subscribed list</small></span></a></div></div></div></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">Open Resources<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-3"><div class="mega-col"><h3>National</h3><a class="tile" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-globe"/></svg></span><span><b>NDLI</b><small>National Digital Library of India</small></span></a><a class="tile" href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><b>Shodhganga</b><small>Indian PhD theses</small></span></a><a class="tile" href="https://vidwan.inflibnet.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-user"/></svg></span><span><b>Vidwan</b><small>Expert profiles database</small></span></a><a class="tile" href="https://nlist.inflibnet.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-link"/></svg></span><span><b>N-LIST</b><small>INFLIBNET consortium</small></span></a></div><div class="mega-col"><h3>Global Open Access</h3><a class="tile" href="https://arxiv.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><b>arXiv</b><small>Preprints</small></span></a><a class="tile" href="https://doaj.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-globe"/></svg></span><span><b>DOAJ</b><small>Open-access journals</small></span></a><a class="tile" href="https://core.ac.uk/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-link"/></svg></span><span><b>CORE</b><small>Aggregated research papers</small></span></a><a class="tile" href="https://zenodo.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-archive"/></svg></span><span><b>Zenodo</b><small>Research data & software</small></span></a></div><div class="mega-col"><h3>Free Courses</h3><a class="tile" href="https://nptel.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-cap"/></svg></span><span><b>NPTEL</b><small>Video and web courses</small></span></a><a class="tile" href="https://ocw.mit.edu/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-cap"/></svg></span><span><b>MIT OpenCourseWare</b><small>Course materials</small></span></a></div></div></div></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">Repository<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-2"><div class="mega-col"><h3>IIITB Research</h3><a class="tile" href="pages/ir.html"><span class="tico"><svg class="i"><use href="#i-archive"/></svg></span><span><b>Institutional Repository</b><small>IIITB theses & papers</small></span></a><a class="tile" href="https://iiitb.irins.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-user"/></svg></span><span><b>IRINS Faculty Profiles</b><small>Portal of IIITB faculty</small></span></a></div><div class="mega-col"><h3>Theses</h3><a class="tile" href="pages/thesis.html"><span class="tico"><svg class="i"><use href="#i-list"/></svg></span><span><b>Thesis Submission Guide</b><small>Shodhganga & IR steps</small></span></a><a class="tile" href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><b>Shodhganga</b><small>National thesis repository</small></span></a></div></div></div></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">Services<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-3"><div class="mega-col"><h3>Borrowing</h3><a class="tile" href="pages/circulation.html"><span class="tico"><svg class="i"><use href="#i-book"/></svg></span><span><b>Circulation & Borrowing</b><small>Issue, return, renewal</small></span></a><a class="tile" href="pages/membership.html"><span class="tico"><svg class="i"><use href="#i-id"/></svg></span><span><b>Membership</b><small>Get your library card</small></span></a></div><div class="mega-col"><h3>Get Documents</h3><a class="tile" href="pages/ill.html"><span class="tico"><svg class="i"><use href="#i-link"/></svg></span><span><b>Inter-Library Loan</b><small>DELNET & INFLIBNET</small></span></a><a class="tile" href="pages/edd.html"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><b>Document Delivery</b><small>Scanned articles in 24–48 h</small></span></a></div><div class="mega-col"><h3>Help</h3><a class="tile" href="pages/reference.html"><span class="tico"><svg class="i"><use href="#i-chat"/></svg></span><span><b>Ask a Librarian</b><small>Reference assistance</small></span></a><a class="tile" href="pages/orientation.html"><span class="tico"><svg class="i"><use href="#i-cap"/></svg></span><span><b>Library Orientation</b><small>Sessions each semester</small></span></a><a class="tile" href="pages/remote.html"><span class="tico"><svg class="i"><use href="#i-lock"/></svg></span><span><b>Remote Access</b><small>Off-campus e-resources</small></span></a></div></div></div></li><li class="has-mega"><button aria-haspopup="true" aria-expanded="false">Research<svg class="i chev"><use href="#i-chev"/></svg></button>
-      <div class="mega glass"><div class="mega-in cols-3"><div class="mega-col"><h3>Research Support</h3><a class="tile" href="pages/research.html"><span class="tico"><svg class="i"><use href="#i-flask"/></svg></span><span><b>Research Support</b><small>Search, metrics, journals</small></span></a><a class="tile" href="pages/subjectguides.html"><span class="tico"><svg class="i"><use href="#i-list"/></svg></span><span><b>Subject Guides</b><small>Resources by department</small></span></a></div><div class="mega-col"><h3>Writing & Citation</h3><a class="tile" href="pages/citation.html"><span class="tico"><svg class="i"><use href="#i-quote"/></svg></span><span><b>Citation Tools</b><small>Zotero, Mendeley, EndNote</small></span></a><a class="tile" href="pages/plagiarism.html"><span class="tico"><svg class="i"><use href="#i-shield"/></svg></span><span><b>Plagiarism Check</b><small>Turnitin & iThenticate</small></span></a></div><div class="mega-col"><h3>Publications</h3><a class="tile" href="https://iiitb.irins.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-user"/></svg></span><span><b>IRINS</b><small>Faculty research profiles</small></span></a><a class="tile" href="pages/newsletter.html"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><b>The Research Compass</b><small>Library newsletter</small></span></a></div></div></div></li><li><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener" class="btn-opac"><svg class="i"><use href="#i-search"/></svg>OPAC</a></li></ul></nav>
-  <button class="ham" id="hamBtn" aria-label="Open menu" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
-</div></header>
-<div class="drawer" id="drawer"><div class="drawer-bg" data-close-drawer></div><div class="drawer-box" id="drawerBox" role="dialog" aria-label="Menu"><div class="drawer-head">Menu<button data-close-drawer aria-label="Close menu"><svg class="i"><use href="#i-x"/></svg></button></div><a href="index.html">Home</a><details><summary>About</summary><a href="pages/about-story.html">About the Library</a><a href="pages/about-mission.html">Mission & Vision</a><a href="pages/team.html">Library Team</a><a href="pages/rules.html">Library Rules</a><a href="pages/lending.html">Lending Policy</a><a href="pages/membership.html">Membership</a><a href="pages/events.html">News & Events</a><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">Patron Instructions</a><a href="pages/newsletter.html">The Research Compass</a></details><details><summary>Resources</summary><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC Catalogue</a><a href="pages/magazines.html">Print Magazines</a><a href="pages/remote.html">Remote Access</a><a href="https://dl.acm.org/" target="_blank" rel="noopener">ACM Digital Library</a><a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener">IEEE Xplore</a><a href="https://www.jstor.org/" target="_blank" rel="noopener">JSTOR</a><a href="https://iopscience.iop.org/" target="_blank" rel="noopener">IOP & APS Journals</a><a href="https://link.springer.com/" target="_blank" rel="noopener">Springer CS & LNCS</a><a href="pages/eresources.html">All E-Resources</a></details><details><summary>Open Resources</summary><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDLI</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a><a href="https://vidwan.inflibnet.ac.in/" target="_blank" rel="noopener">Vidwan</a><a href="https://nlist.inflibnet.ac.in/" target="_blank" rel="noopener">N-LIST</a><a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a><a href="https://doaj.org/" target="_blank" rel="noopener">DOAJ</a><a href="https://core.ac.uk/" target="_blank" rel="noopener">CORE</a><a href="https://zenodo.org/" target="_blank" rel="noopener">Zenodo</a><a href="https://nptel.ac.in/" target="_blank" rel="noopener">NPTEL</a><a href="https://ocw.mit.edu/" target="_blank" rel="noopener">MIT OpenCourseWare</a></details><details><summary>Repository</summary><a href="pages/ir.html">Institutional Repository</a><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS Faculty Profiles</a><a href="pages/thesis.html">Thesis Submission Guide</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a></details><details><summary>Services</summary><a href="pages/circulation.html">Circulation & Borrowing</a><a href="pages/membership.html">Membership</a><a href="pages/ill.html">Inter-Library Loan</a><a href="pages/edd.html">Document Delivery</a><a href="pages/reference.html">Ask a Librarian</a><a href="pages/orientation.html">Library Orientation</a><a href="pages/remote.html">Remote Access</a></details><details><summary>Research</summary><a href="pages/research.html">Research Support</a><a href="pages/subjectguides.html">Subject Guides</a><a href="pages/citation.html">Citation Tools</a><a href="pages/plagiarism.html">Plagiarism Check</a><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS</a><a href="pages/newsletter.html">The Research Compass</a></details><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a></div></div>
-<main id="main">
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <div class="eyebrow"><svg class="i"><use href="#i-book"/></svg>Library &amp; Information Centre</div>
-    <h1>Your gateway to <em>knowledge</em> and discovery</h1>
-    <p class="hero-sub">Right information · Right time · Right format — serving every member of the IIITB community.</p>
-    <div class="s-tabs" role="tablist" aria-label="Search scope">
-      <button class="stab on" role="tab" data-scope="all">All Resources</button><button class="stab" role="tab" data-scope="books">Books</button><button class="stab" role="tab" data-scope="journals">E-Journals</button><button class="stab" role="tab" data-scope="theses">Theses</button><button class="stab" role="tab" data-scope="irins">IRINS</button>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" />
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24">
+      <path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" />
+      <path d="M4 19V5M9 7h6" />
+    </symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24">
+      <rect x="6" y="6" width="12" height="12" rx="1" />
+      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24">
+      <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+    </symbol>
+    <symbol id="i-news" viewBox="0 0 24 24">
+      <path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM19 8h2v10a2 2 0 0 1-2 2M8 8h8M8 12h8M8 16h5" />
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.5" />
+      <path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.5.6 4 2.5 4 5" />
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24">
+      <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+      <path d="M14 3v5h5M9 13h6M9 17h6" />
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="11" width="14" height="10" rx="2" />
+      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" />
+      <circle cx="12" cy="9" r="2.5" />
+    </symbol>
+    <symbol id="i-archive" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="5" rx="1" />
+      <path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+      <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1" />
+    </symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5z" />
+      <path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6" />
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M4 5h16v11H9l-5 4z" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M4 20V4M4 20h16M8 16v-5M13 16V8M18 16v-3" />
+    </symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24">
+      <path d="M5 7h5v6a4 4 0 0 1-4 4M14 7h5v6a4 4 0 0 1-4 4" />
+    </symbol>
+    <symbol id="i-id" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <circle cx="9" cy="11" r="2" />
+      <path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M15 10h3M15 14h3" />
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24">
+      <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" />
+    </symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24">
+      <path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3" />
+      <path d="M7.5 15h9" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6" />
+    </symbol>
+    <symbol id="i-right" viewBox="0 0 24 24">
+      <path d="m9 6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-left" viewBox="0 0 24 24">
+      <path d="m15 6-6 6 6 6" />
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path d="m6 15 6-6 6 6" />
+    </symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24">
+      <path d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3" />
+    </symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M3 10h18M8 3v4M16 3v4" />
+    </symbol>
+  </svg>
+  <div class="bg-blobs" aria-hidden="true"></div>
+  <script src="components/topbar.js"></script>
+  <script src="components/navbar.js"></script>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><svg class="i">
+              <use href="#i-book" />
+            </svg>Library &amp; Information Centre</div>
+          <h1>Your gateway to <em>knowledge</em> and discovery</h1>
+          <p class="hero-sub">Right information · Right time · Right format — serving every member of the IIITB
+            community.</p>
+          <div class="s-tabs" role="tablist" aria-label="Search scope">
+            <button class="stab on" role="tab" data-scope="all">All Resources</button><button class="stab" role="tab"
+              data-scope="books">Books</button><button class="stab" role="tab"
+              data-scope="journals">E-Journals</button><button class="stab" role="tab"
+              data-scope="theses">Theses</button><button class="stab" role="tab" data-scope="irins">IRINS</button>
+          </div>
+          <form class="s-box" id="searchForm" role="search"><svg class="i">
+              <use href="#i-search" />
+            </svg><input type="text" id="srch" placeholder="Search library catalogue and more…"
+              aria-label="Search the catalogue" /><button class="s-btn" type="submit" aria-label="Search">Search <svg
+                class="i">
+                <use href="#i-right" />
+              </svg></button></form>
+          <p class="s-hint">Quick links: <a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a><a
+              href="https://dl.acm.org/" target="_blank" rel="noopener">ACM DL</a><a href="https://ieeexplore.ieee.org/"
+              target="_blank" rel="noopener">IEEE Xplore</a><a href="https://www.jstor.org/" target="_blank"
+              rel="noopener">JSTOR</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank"
+              rel="noopener">Shodhganga</a></p>
+        </div>
+        <aside class="hours-card glass-dark" aria-label="Library hours">
+          <h2><svg class="i">
+              <use href="#i-clock" />
+            </svg>Library Hours <span class="pill" id="openPill">Open</span></h2>
+          <table class="hrs">
+            <tr>
+              <td>Mon – Fri</td>
+              <td>8:00 AM – 10:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sat &amp; Sun</td>
+              <td>9:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Public Holidays</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td>E-Resources</td>
+              <td>24 × 7</td>
+            </tr>
+          </table>
+          <div class="hc-contact"><strong>Office: Mon–Fri, 9 AM – 5 PM</strong><a href="tel:+918041407777"><svg
+                class="i">
+                <use href="#i-phone" />
+              </svg>+91 80 4140 7777</a><a href="mailto:library@iiitb.ac.in"><svg class="i">
+                <use href="#i-mail" />
+              </svg>library@iiitb.ac.in</a></div>
+        </aside>
+      </div>
+      <div class="wrap stats" id="stats">
+        <div class="stat glass-dark"><span class="sn" data-t="18000" data-s="+">0</span>
+          <div class="sl">Print Volumes</div>
+        </div>
+        <div class="stat glass-dark"><span class="sn" data-t="6" data-s="+">0</span>
+          <div class="sl">E-Resources</div>
+        </div>
+        <div class="stat glass-dark"><span class="sn" data-t="24" data-s="">0</span>
+          <div class="sl">Print Magazines</div>
+        </div>
+        <div class="stat glass-dark"><span class="sn" data-t="54" data-s="+">0</span>
+          <div class="sl">IRINS Profiles</div>
+        </div>
+        <div class="stat glass-dark"><span class="sn">Koha</span>
+          <div class="sl">Library System</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Find your way</div>
+            <h2 class="sec-h">Library for…</h2>
+          </div>
+        </div>
+        <div class="aud-grid">
+          <div class="aud glass">
+            <div class="tico big"><svg class="i">
+                <use href="#i-cap" />
+              </svg></div>
+            <h3>B.Tech / iMTech / M.Tech</h3>
+            <div class="lim">3–4 books · 15 days</div>
+            <ul>
+              <li><a href="pages/lending.html">Lending policy<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/orientation.html">Library orientation<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="https://idp.iiitb.ac.in/" target="_blank" rel="noopener">Off-campus access<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+            </ul>
+          </div>
+          <div class="aud glass">
+            <div class="tico big"><svg class="i">
+                <use href="#i-flask" />
+              </svg></div>
+            <h3>PhD / MS Scholars</h3>
+            <div class="lim">6 books · 30 days</div>
+            <ul>
+              <li><a href="pages/research.html">Research support<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/thesis.html">Thesis submission guide<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/plagiarism.html">Plagiarism check<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+            </ul>
+          </div>
+          <div class="aud glass">
+            <div class="tico big"><svg class="i">
+                <use href="#i-users" />
+              </svg></div>
+            <h3>Faculty & Staff</h3>
+            <div class="lim">8 books · 30 days</div>
+            <ul>
+              <li><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS profiles<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/edd.html">Document delivery<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/ill.html">Inter-library loan<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+            </ul>
+          </div>
+          <div class="aud glass">
+            <div class="tico big"><svg class="i">
+                <use href="#i-id" />
+              </svg></div>
+            <h3>Alumni & External</h3>
+            <div class="lim">2 books · 15 days</div>
+            <ul>
+              <li><a href="pages/membership.html">Membership<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/rules.html">Library rules<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+              <li><a href="pages/about-story.html">About the library<svg class="i">
+                    <use href="#i-right" />
+                  </svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec dark" id="arrivals">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">New additions</div>
+            <h2 class="sec-h">Latest books &amp; arrivals</h2>
+            <p class="sec-sub">Select a cover for details. All titles are catalogued in the Koha OPAC.</p>
+          </div>
+          <a class="link-btn" href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">View all in OPAC <svg
+              class="i">
+              <use href="#i-right" />
+            </svg></a>
+        </div>
+        <div class="sl-tabs" id="slTabs"><button class="slt on" data-cat="all">All</button><button class="slt"
+            data-cat="cs">Computer Science</button><button class="slt" data-cat="ai">AI &amp; Data
+            Science</button><button class="slt" data-cat="ece">Electronics</button><button class="slt"
+            data-cat="mgt">Management</button><button class="slt" data-cat="lis">Library Science</button></div>
+        <div class="sl-outer"><button class="sl-arrow sl-prev" id="slPrev" aria-label="Previous"><svg class="i">
+              <use href="#i-left" />
+            </svg></button>
+          <div class="sl-track" id="slTrack"></div><button class="sl-arrow sl-next" id="slNext" aria-label="Next"><svg
+              class="i">
+              <use href="#i-right" />
+            </svg></button>
+        </div>
+        <p class="cover-credit">Book covers courtesy of <a href="https://openlibrary.org" target="_blank"
+            rel="noopener">Open Library</a>.</p>
+      </div>
+    </section>
+    <div class="modal-bg" id="bookModal" role="dialog" aria-modal="true">
+      <div class="modal glass"><button class="modal-x" id="modalClose" aria-label="Close"><svg class="i">
+            <use href="#i-x" />
+          </svg></button>
+        <div id="modalBody"></div>
+      </div>
     </div>
-    <form class="s-box" id="searchForm" role="search"><svg class="i"><use href="#i-search"/></svg><input type="text" id="srch" placeholder="Search library catalogue and more…" aria-label="Search the catalogue"/><button class="s-btn" type="submit" aria-label="Search">Search <svg class="i"><use href="#i-right"/></svg></button></form>
-    <p class="s-hint">Quick links: <a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a><a href="https://dl.acm.org/" target="_blank" rel="noopener">ACM DL</a><a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener">IEEE Xplore</a><a href="https://www.jstor.org/" target="_blank" rel="noopener">JSTOR</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a></p>
-  </div>
-  <aside class="hours-card glass-dark" aria-label="Library hours">
-    <h2><svg class="i"><use href="#i-clock"/></svg>Library Hours <span class="pill" id="openPill">Open</span></h2>
-    <table class="hrs"><tr><td>Mon – Fri</td><td>8:00 AM – 10:00 PM</td></tr><tr><td>Sat &amp; Sun</td><td>9:00 AM – 6:00 PM</td></tr><tr><td>Public Holidays</td><td>Closed</td></tr><tr><td>E-Resources</td><td>24 × 7</td></tr></table>
-    <div class="hc-contact"><strong>Office: Mon–Fri, 9 AM – 5 PM</strong><a href="tel:+918041407777"><svg class="i"><use href="#i-phone"/></svg>+91 80 4140 7777</a><a href="mailto:library@iiitb.ac.in"><svg class="i"><use href="#i-mail"/></svg>library@iiitb.ac.in</a></div>
-  </aside>
-</div>
-<div class="wrap stats" id="stats">
-  <div class="stat glass-dark"><span class="sn" data-t="50000" data-s="">0</span><div class="sl">Print Volumes</div></div>
-  <div class="stat glass-dark"><span class="sn" data-t="6" data-s="+">0</span><div class="sl">E-Resources</div></div>
-  <div class="stat glass-dark"><span class="sn" data-t="24" data-s="">0</span><div class="sl">Print Magazines</div></div>
-  <div class="stat glass-dark"><span class="sn" data-t="54" data-s="+">0</span><div class="sl">IRINS Profiles</div></div>
-  <div class="stat glass-dark"><span class="sn">Koha</span><div class="sl">Library System</div></div>
-</div></section>
 
-<section class="sec"><div class="wrap">
-  <div class="sec-head"><div><div class="sec-tag">Find your way</div><h2 class="sec-h">Library for…</h2></div></div>
-  <div class="aud-grid">
-    <div class="aud glass"><div class="tico big"><svg class="i"><use href="#i-cap"/></svg></div><h3>B.Tech / iMTech / M.Tech</h3><div class="lim">3–4 books · 15 days</div><ul><li><a href="pages/lending.html">Lending policy<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/orientation.html">Library orientation<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/remote.html">Off-campus access<svg class="i"><use href="#i-right"/></svg></a></li></ul></div>
-    <div class="aud glass"><div class="tico big"><svg class="i"><use href="#i-flask"/></svg></div><h3>PhD / MS Scholars</h3><div class="lim">6 books · 30 days</div><ul><li><a href="pages/research.html">Research support<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/thesis.html">Thesis submission guide<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/plagiarism.html">Plagiarism check<svg class="i"><use href="#i-right"/></svg></a></li></ul></div>
-    <div class="aud glass"><div class="tico big"><svg class="i"><use href="#i-users"/></svg></div><h3>Faculty & Staff</h3><div class="lim">8 books · 30 days</div><ul><li><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS profiles<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/edd.html">Document delivery<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/ill.html">Inter-library loan<svg class="i"><use href="#i-right"/></svg></a></li></ul></div>
-    <div class="aud glass"><div class="tico big"><svg class="i"><use href="#i-id"/></svg></div><h3>Alumni & External</h3><div class="lim">2 books · 15 days</div><ul><li><a href="pages/membership.html">Membership<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/rules.html">Library rules<svg class="i"><use href="#i-right"/></svg></a></li><li><a href="pages/about-story.html">About the library<svg class="i"><use href="#i-right"/></svg></a></li></ul></div>
-  </div>
-</div></section>
+    <section class="sec" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Browse</div>
+            <h2 class="sec-h">Library resources &amp; services</h2>
+          </div>
+        </div>
+        <div class="chips" id="svcChips"><button class="chip on" data-f="all">All</button><button class="chip"
+            data-f="Services">Services</button><button class="chip" data-f="E-Resources">E-Resources</button><button
+            class="chip" data-f="Open Access">Open Access</button><button class="chip"
+            data-f="Research">Research</button><button class="chip" data-f="About">About &amp; Policies</button></div>
+        <div class="svc-grid" id="svcGrid"><a class="svc glass" data-c="Services" href="http://opac.iiitb.ac.in/"
+            target="_blank" rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-search" />
+              </svg></span><span>
+              <h3>OPAC Catalogue</h3>
+              <p>Search, reserve and renew books</p>
+            </span></a><a class="svc glass" data-c="Services" href="pages/circulation.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-book" />
+              </svg></span><span>
+              <h3>Circulation & Borrowing</h3>
+              <p>Issue, return, renewal, fines</p>
+            </span></a><a class="svc glass" data-c="Services" href="pages/ill.html"><span class="tico"><svg class="i">
+                <use href="#i-link" />
+              </svg></span><span>
+              <h3>Inter-Library Loan</h3>
+              <p>DELNET & INFLIBNET network</p>
+            </span></a><a class="svc glass" data-c="Services" href="pages/edd.html"><span class="tico"><svg class="i">
+                <use href="#i-file" />
+              </svg></span><span>
+              <h3>Document Delivery</h3>
+              <p>Scanned articles in 24–48 h</p>
+            </span></a><a class="svc glass" data-c="Services" href="pages/reference.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-chat" />
+              </svg></span><span>
+              <h3>Ask a Librarian</h3>
+              <p>Reference help, reply in 1 day</p>
+            </span></a><a class="svc glass" data-c="Services" href="pages/orientation.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-cap" />
+              </svg></span><span>
+              <h3>Library Orientation</h3>
+              <p>Sessions every semester</p>
+            </span></a><a class="svc glass" data-c="Services" href="https://idp.iiitb.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg
+                class="i">
+                <use href="#i-lock" />
+              </svg></span><span>
+              <h3>Remote Access</h3>
+              <p>VPN (faculty) / Shibboleth (students)</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="https://dl.acm.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-chip" />
+              </svg></span><span>
+              <h3>ACM Digital Library</h3>
+              <p>Computing journals</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="https://ieeexplore.ieee.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-bolt" />
+              </svg></span><span>
+              <h3>IEEE Xplore</h3>
+              <p>CS & ECE journals</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="https://www.jstor.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-news" />
+              </svg></span><span>
+              <h3>JSTOR</h3>
+              <p>Humanities & sciences</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="https://iopscience.iop.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-flask" />
+              </svg></span><span>
+              <h3>IOP & APS Journals</h3>
+              <p>Physics</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="https://link.springer.com/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-book" />
+              </svg></span><span>
+              <h3>Springer CS & LNCS</h3>
+              <p>eBooks and proceedings</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="pages/magazines.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-news" />
+              </svg></span><span>
+              <h3>Print Magazines</h3>
+              <p>24 subscriptions</p>
+            </span></a><a class="svc glass" data-c="E-Resources" href="pages/eresources.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-archive" />
+              </svg></span><span>
+              <h3>All E-Resources</h3>
+              <p>Full subscribed list</p>
+            </span></a><a class="svc glass" data-c="Open Access" href="https://ndl.iitkgp.ac.in/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-globe" />
+              </svg></span><span>
+              <h3>NDLI</h3>
+              <p>National Digital Library</p>
+            </span></a><a class="svc glass" data-c="Open Access" href="https://shodhganga.inflibnet.ac.in/"
+            target="_blank" rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-file" />
+              </svg></span><span>
+              <h3>Shodhganga</h3>
+              <p>Indian PhD theses</p>
+            </span></a><a class="svc glass" data-c="Open Access" href="https://arxiv.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-file" />
+              </svg></span><span>
+              <h3>arXiv</h3>
+              <p>Preprints</p>
+            </span></a><a class="svc glass" data-c="Open Access" href="https://nptel.ac.in/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-cap" />
+              </svg></span><span>
+              <h3>NPTEL</h3>
+              <p>Video & web courses</p>
+            </span></a><a class="svc glass" data-c="Research" href="pages/ir.html"><span class="tico"><svg class="i">
+                <use href="#i-archive" />
+              </svg></span><span>
+              <h3>Institutional Repository</h3>
+              <p>IIITB theses & papers</p>
+            </span></a><a class="svc glass" data-c="Research" href="https://iiitb.irins.org/" target="_blank"
+            rel="noopener"><span class="tico"><svg class="i">
+                <use href="#i-user" />
+              </svg></span><span>
+              <h3>IRINS</h3>
+              <p>Faculty research profiles</p>
+            </span></a><a class="svc glass" data-c="Research" href="pages/research.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-flask" />
+              </svg></span><span>
+              <h3>Research Support</h3>
+              <p>Search, metrics, journal choice</p>
+            </span></a><a class="svc glass" data-c="Research" href="pages/citation.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-quote" />
+              </svg></span><span>
+              <h3>Citation Tools</h3>
+              <p>Zotero, Mendeley, EndNote</p>
+            </span></a><a class="svc glass" data-c="Research" href="pages/plagiarism.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-shield" />
+              </svg></span><span>
+              <h3>Plagiarism Check</h3>
+              <p>Turnitin & iThenticate</p>
+            </span></a><a class="svc glass" data-c="Research" href="pages/thesis.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-list" />
+              </svg></span><span>
+              <h3>Thesis Submission</h3>
+              <p>Shodhganga & IR steps</p>
+            </span></a><a class="svc glass" data-c="About" href="pages/team.html"><span class="tico"><svg class="i">
+                <use href="#i-users" />
+              </svg></span><span>
+              <h3>Library Team</h3>
+              <p>Staff & responsibilities</p>
+            </span></a><a class="svc glass" data-c="About" href="pages/rules.html"><span class="tico"><svg class="i">
+                <use href="#i-list" />
+              </svg></span><span>
+              <h3>Rules & Conduct</h3>
+              <p>Code of conduct</p>
+            </span></a><a class="svc glass" data-c="About" href="pages/lending.html"><span class="tico"><svg class="i">
+                <use href="#i-file" />
+              </svg></span><span>
+              <h3>Lending Policy</h3>
+              <p>Limits, loan period, fines</p>
+            </span></a><a class="svc glass" data-c="About" href="pages/membership.html"><span class="tico"><svg
+                class="i">
+                <use href="#i-id" />
+              </svg></span><span>
+              <h3>Membership</h3>
+              <p>Students, alumni, external</p>
+            </span></a></div>
+      </div>
+    </section>
 
-<section class="sec dark" id="arrivals"><div class="wrap">
-  <div class="sec-head"><div><div class="sec-tag">New additions</div><h2 class="sec-h">Latest books &amp; arrivals</h2><p class="sec-sub">Select a cover for details. All titles are catalogued in the Koha OPAC.</p></div>
-  <a class="link-btn" href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">View all in OPAC <svg class="i"><use href="#i-right"/></svg></a></div>
-  <div class="sl-tabs" id="slTabs"><button class="slt on" data-cat="all">All</button><button class="slt" data-cat="cs">Computer Science</button><button class="slt" data-cat="ai">AI &amp; Data Science</button><button class="slt" data-cat="ece">Electronics</button><button class="slt" data-cat="mgt">Management</button><button class="slt" data-cat="lis">Library Science</button></div>
-  <div class="sl-outer"><button class="sl-arrow sl-prev" id="slPrev" aria-label="Previous"><svg class="i"><use href="#i-left"/></svg></button><div class="sl-track" id="slTrack"></div><button class="sl-arrow sl-next" id="slNext" aria-label="Next"><svg class="i"><use href="#i-right"/></svg></button></div>
-  <p class="cover-credit">Book covers courtesy of <a href="https://openlibrary.org" target="_blank" rel="noopener">Open Library</a>.</p>
-</div></section>
-<div class="modal-bg" id="bookModal" role="dialog" aria-modal="true"><div class="modal glass"><button class="modal-x" id="modalClose" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button><div id="modalBody"></div></div></div>
+    <section class="sec" id="news">
+      <div class="wrap info-grid">
+        <div class="card glass">
+          <h3><svg class="i">
+              <use href="#i-clock" />
+            </svg>Hours &amp; Access</h3>
+          <table class="hrs light">
+            <tr>
+              <td>Mon – Fri</td>
+              <td>8:00 AM – 10:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sat &amp; Sun</td>
+              <td>9:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Holidays</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td>E-Resources</td>
+              <td>24 × 7</td>
+            </tr>
+          </table>
+          <p class="muted-p">Carry your institute ID card. Books can be renewed online through the OPAC.</p><a
+            class="link-btn" href="pages/rules.html">Library rules <svg class="i">
+              <use href="#i-right" />
+            </svg></a>
+        </div>
+        <div class="card glass">
+          <h3><svg class="i">
+              <use href="#i-news" />
+            </svg>News &amp; Announcements</h3>
+          <ul class="news">
+            <li><span class="dot"></span>
+              <div><b class="new">NEW</b>New Books Added – June 2025 list available in OPAC<time>10 June 2025</time>
+              </div>
+            </li>
+            <li><span class="dot"></span>
+              <div><b class="new">NEW</b>The Research Compass – Issue 18 published (Module 3)<time>8 June 2025</time>
+              </div>
+            </li>
+            <li><span class="dot"></span>
+              <div>Library Orientation for PhD/MS scholars – June 20, 2025<time>5 June 2025</time></div>
+            </li>
+            <li><span class="dot"></span>
+              <div>Scopus & WoS Training Workshop – June 25, 2025<time>2 June 2025</time></div>
+            </li>
+            <li><span class="dot"></span>
+              <div>Trial access: Taylor & Francis – until July 15, 2025<time>30 May 2025</time></div>
+            </li>
+          </ul>
+          <a class="link-btn" href="pages/events.html">All news &amp; events <svg class="i">
+              <use href="#i-right" />
+            </svg></a>
+        </div>
+        <div class="card glass">
+          <h3><svg class="i">
+              <use href="#i-pin" />
+            </svg>Contact &amp; Links</h3>
+          <div class="c-row"><svg class="i">
+              <use href="#i-pin" />
+            </svg>
+            <div><strong>Address</strong>26/C, Electronics City Phase 1, Hosur Road, Bengaluru – 560 100</div>
+          </div>
+          <div class="c-row"><svg class="i">
+              <use href="#i-mail" />
+            </svg>
+            <div><strong>Email</strong><a href="mailto:library@iiitb.ac.in">library@iiitb.ac.in</a></div>
+          </div>
+          <div class="c-row"><svg class="i">
+              <use href="#i-phone" />
+            </svg>
+            <div><strong>Phone</strong><a href="tel:+918041407777">+91 80 4140 7777</a></div>
+          </div>
+          <div class="c-row"><svg class="i">
+              <use href="#i-search" />
+            </svg>
+            <div><strong>OPAC</strong><a href="http://opac.iiitb.ac.in/" target="_blank"
+                rel="noopener">opac.iiitb.ac.in</a></div>
+          </div>
+          <div class="c-row"><svg class="i">
+              <use href="#i-user" />
+            </svg>
+            <div><strong>IRINS</strong><a href="https://iiitb.irins.org/" target="_blank"
+                rel="noopener">iiitb.irins.org</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="sec" id="services"><div class="wrap">
-  <div class="sec-head"><div><div class="sec-tag">Browse</div><h2 class="sec-h">Library resources &amp; services</h2></div></div>
-  <div class="chips" id="svcChips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="Services">Services</button><button class="chip" data-f="E-Resources">E-Resources</button><button class="chip" data-f="Open Access">Open Access</button><button class="chip" data-f="Research">Research</button><button class="chip" data-f="About">About &amp; Policies</button></div>
-  <div class="svc-grid" id="svcGrid"><a class="svc glass" data-c="Services" href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-search"/></svg></span><span><h3>OPAC Catalogue</h3><p>Search, reserve and renew books</p></span></a><a class="svc glass" data-c="Services" href="pages/circulation.html"><span class="tico"><svg class="i"><use href="#i-book"/></svg></span><span><h3>Circulation & Borrowing</h3><p>Issue, return, renewal, fines</p></span></a><a class="svc glass" data-c="Services" href="pages/ill.html"><span class="tico"><svg class="i"><use href="#i-link"/></svg></span><span><h3>Inter-Library Loan</h3><p>DELNET & INFLIBNET network</p></span></a><a class="svc glass" data-c="Services" href="pages/edd.html"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><h3>Document Delivery</h3><p>Scanned articles in 24–48 h</p></span></a><a class="svc glass" data-c="Services" href="pages/reference.html"><span class="tico"><svg class="i"><use href="#i-chat"/></svg></span><span><h3>Ask a Librarian</h3><p>Reference help, reply in 1 day</p></span></a><a class="svc glass" data-c="Services" href="pages/orientation.html"><span class="tico"><svg class="i"><use href="#i-cap"/></svg></span><span><h3>Library Orientation</h3><p>Sessions every semester</p></span></a><a class="svc glass" data-c="Services" href="pages/remote.html"><span class="tico"><svg class="i"><use href="#i-lock"/></svg></span><span><h3>Remote Access</h3><p>VPN (faculty) / Shibboleth (students)</p></span></a><a class="svc glass" data-c="E-Resources" href="https://dl.acm.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-chip"/></svg></span><span><h3>ACM Digital Library</h3><p>Computing journals</p></span></a><a class="svc glass" data-c="E-Resources" href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-bolt"/></svg></span><span><h3>IEEE Xplore</h3><p>CS & ECE journals</p></span></a><a class="svc glass" data-c="E-Resources" href="https://www.jstor.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><h3>JSTOR</h3><p>Humanities & sciences</p></span></a><a class="svc glass" data-c="E-Resources" href="https://iopscience.iop.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-flask"/></svg></span><span><h3>IOP & APS Journals</h3><p>Physics</p></span></a><a class="svc glass" data-c="E-Resources" href="https://link.springer.com/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-book"/></svg></span><span><h3>Springer CS & LNCS</h3><p>eBooks and proceedings</p></span></a><a class="svc glass" data-c="E-Resources" href="pages/magazines.html"><span class="tico"><svg class="i"><use href="#i-news"/></svg></span><span><h3>Print Magazines</h3><p>24 subscriptions</p></span></a><a class="svc glass" data-c="E-Resources" href="pages/eresources.html"><span class="tico"><svg class="i"><use href="#i-archive"/></svg></span><span><h3>All E-Resources</h3><p>Full subscribed list</p></span></a><a class="svc glass" data-c="Open Access" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-globe"/></svg></span><span><h3>NDLI</h3><p>National Digital Library</p></span></a><a class="svc glass" data-c="Open Access" href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><h3>Shodhganga</h3><p>Indian PhD theses</p></span></a><a class="svc glass" data-c="Open Access" href="https://arxiv.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><h3>arXiv</h3><p>Preprints</p></span></a><a class="svc glass" data-c="Open Access" href="https://nptel.ac.in/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-cap"/></svg></span><span><h3>NPTEL</h3><p>Video & web courses</p></span></a><a class="svc glass" data-c="Research" href="pages/ir.html"><span class="tico"><svg class="i"><use href="#i-archive"/></svg></span><span><h3>Institutional Repository</h3><p>IIITB theses & papers</p></span></a><a class="svc glass" data-c="Research" href="https://iiitb.irins.org/" target="_blank" rel="noopener"><span class="tico"><svg class="i"><use href="#i-user"/></svg></span><span><h3>IRINS</h3><p>Faculty research profiles</p></span></a><a class="svc glass" data-c="Research" href="pages/research.html"><span class="tico"><svg class="i"><use href="#i-flask"/></svg></span><span><h3>Research Support</h3><p>Search, metrics, journal choice</p></span></a><a class="svc glass" data-c="Research" href="pages/citation.html"><span class="tico"><svg class="i"><use href="#i-quote"/></svg></span><span><h3>Citation Tools</h3><p>Zotero, Mendeley, EndNote</p></span></a><a class="svc glass" data-c="Research" href="pages/plagiarism.html"><span class="tico"><svg class="i"><use href="#i-shield"/></svg></span><span><h3>Plagiarism Check</h3><p>Turnitin & iThenticate</p></span></a><a class="svc glass" data-c="Research" href="pages/thesis.html"><span class="tico"><svg class="i"><use href="#i-list"/></svg></span><span><h3>Thesis Submission</h3><p>Shodhganga & IR steps</p></span></a><a class="svc glass" data-c="About" href="pages/team.html"><span class="tico"><svg class="i"><use href="#i-users"/></svg></span><span><h3>Library Team</h3><p>Staff & responsibilities</p></span></a><a class="svc glass" data-c="About" href="pages/rules.html"><span class="tico"><svg class="i"><use href="#i-list"/></svg></span><span><h3>Rules & Conduct</h3><p>Code of conduct</p></span></a><a class="svc glass" data-c="About" href="pages/lending.html"><span class="tico"><svg class="i"><use href="#i-file"/></svg></span><span><h3>Lending Policy</h3><p>Limits, loan period, fines</p></span></a><a class="svc glass" data-c="About" href="pages/membership.html"><span class="tico"><svg class="i"><use href="#i-id"/></svg></span><span><h3>Membership</h3><p>Students, alumni, external</p></span></a></div>
-</div></section>
+    <section class="sec" id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Help</div>
+            <h2 class="sec-h">How do I…</h2>
+          </div>
+        </div>
+        <div class="faq">
+          <details class="glass">
+            <summary>Borrow or renew a book?</summary>
+            <div class="ans">Present your IIITB ID card at the circulation desk. Renew online via <a
+                href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a> or at the desk, provided no
+              reservation is pending. <a href="pages/lending.html">See the lending policy →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Access e-resources from off campus?</summary>
+            <div class="ans">Faculty connect through the IIITB VPN; students use Shibboleth login and select “IIIT
+              Bangalore”. <a href="https://idp.iiitb.ac.in/" target="_blank" rel="noopener">IIITB Off-Campus Access →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Submit my PhD thesis?</summary>
+            <div class="ans">Theses go to Shodhganga and the IIITB Institutional Repository before the degree is
+              awarded. <a href="pages/thesis.html">Step-by-step guide →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Get a book or article we don’t have?</summary>
+            <div class="ans">Request it through Inter-Library Loan (3–7 working days) or Electronic Document Delivery
+              (24–48 hours). <a href="pages/ill.html">Inter-library loan →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Check my thesis or manuscript for plagiarism?</summary>
+            <div class="ans">Send the document to the library; Turnitin or iThenticate reports are returned in 1–2
+              working days. <a href="pages/plagiarism.html">Plagiarism check →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Become a member as an alumnus or external user?</summary>
+            <div class="ans">Collect the application form, submit it with a photo and ID proof, pay the fee, and receive
+              your card within 2 working days. <a href="pages/membership.html">Membership →</a></div>
+          </details>
+          <details class="glass">
+            <summary>Get help with a literature search or citations?</summary>
+            <div class="ans">Walk in during library hours or email <a
+                href="mailto:library@iiitb.ac.in">library@iiitb.ac.in</a>; we reply within 1 working day. <a
+                href="pages/reference.html">Ask a librarian →</a></div>
+          </details>
+        </div>
+      </div>
+    </section>
 
-<section class="sec" id="news"><div class="wrap info-grid">
-  <div class="card glass"><h3><svg class="i"><use href="#i-clock"/></svg>Hours &amp; Access</h3>
-    <table class="hrs light"><tr><td>Mon – Fri</td><td>8:00 AM – 10:00 PM</td></tr><tr><td>Sat &amp; Sun</td><td>9:00 AM – 6:00 PM</td></tr><tr><td>Holidays</td><td>Closed</td></tr><tr><td>E-Resources</td><td>24 × 7</td></tr></table>
-    <p class="muted-p">Carry your institute ID card. Books can be renewed online through the OPAC.</p><a class="link-btn" href="pages/rules.html">Library rules <svg class="i"><use href="#i-right"/></svg></a></div>
-  <div class="card glass"><h3><svg class="i"><use href="#i-news"/></svg>News &amp; Announcements</h3>
-    <ul class="news"><li><span class="dot"></span><div><b class="new">NEW</b>New Books Added – June 2025 list available in OPAC<time>10 June 2025</time></div></li><li><span class="dot"></span><div><b class="new">NEW</b>The Research Compass – Issue 18 published (Module 3)<time>8 June 2025</time></div></li><li><span class="dot"></span><div>Library Orientation for PhD/MS scholars – June 20, 2025<time>5 June 2025</time></div></li><li><span class="dot"></span><div>Scopus & WoS Training Workshop – June 25, 2025<time>2 June 2025</time></div></li><li><span class="dot"></span><div>Trial access: Taylor & Francis – until July 15, 2025<time>30 May 2025</time></div></li></ul>
-    <a class="link-btn" href="pages/events.html">All news &amp; events <svg class="i"><use href="#i-right"/></svg></a></div>
-  <div class="card glass"><h3><svg class="i"><use href="#i-pin"/></svg>Contact &amp; Links</h3>
-    <div class="c-row"><svg class="i"><use href="#i-pin"/></svg><div><strong>Address</strong>26/C, Electronics City Phase 1, Hosur Road, Bengaluru – 560 100</div></div>
-    <div class="c-row"><svg class="i"><use href="#i-mail"/></svg><div><strong>Email</strong><a href="mailto:library@iiitb.ac.in">library@iiitb.ac.in</a></div></div>
-    <div class="c-row"><svg class="i"><use href="#i-phone"/></svg><div><strong>Phone</strong><a href="tel:+918041407777">+91 80 4140 7777</a></div></div>
-    <div class="c-row"><svg class="i"><use href="#i-search"/></svg><div><strong>OPAC</strong><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">opac.iiitb.ac.in</a></div></div>
-    <div class="c-row"><svg class="i"><use href="#i-user"/></svg><div><strong>IRINS</strong><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">iiitb.irins.org</a></div></div></div>
-</div></section>
+    <section class="nl" aria-label="Library updates">
+      <div class="wrap">
+        <div>
+          <h3>Library updates &amp; alerts</h3>
+          <p>New arrivals, workshops, database trials and service updates.</p>
+        </div>
+        <form id="nlForm"><input type="email" id="nlEmail" placeholder="your.email@iiitb.ac.in"
+            aria-label="Email address" required /><button type="submit">Subscribe</button></form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="ft-grid">
+        <div class="ft-brand">
+          <div class="brand">
+            <div class="brand-mark"><img src="assets/IIITBlogo.png" alt="IIITB Logo" /></div>
+            <div class="brand-text"><strong>Library &amp; Information Centre</strong><span>IIIT Bangalore</span></div>
+          </div>
+          <p>Supporting academic excellence through curated resources, research services and information literacy.
+            <em>Right information · Right time · Right format.</em>
+          </p>
+          <p style="margin-top:10px"><svg class="i">
+              <use href="#i-pin" />
+            </svg> 26/C, Electronics City Phase 1, Hosur Road, Bengaluru – 560 100</p>
+          <div class="ft-soc"><a href="https://www.facebook.com/IIITBofficial/" target="_blank" rel="noopener"
+              aria-label="Facebook">f</a><a href="https://twitter.com/iiitb_official" target="_blank" rel="noopener"
+              aria-label="X">𝕏</a><a href="https://www.linkedin.com/school/iiit-bangalore/" target="_blank"
+              rel="noopener" aria-label="LinkedIn">in</a><a href="https://www.youtube.com/@IIITB_official"
+              target="_blank" rel="noopener" aria-label="YouTube">▶</a></div>
+        </div>
+        <div>
+          <h4>E-Resources</h4>
+          <ul>
+            <li><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC (Koha)</a></li>
+            <li><a href="https://dl.acm.org/" target="_blank" rel="noopener">ACM Digital Library</a></li>
+            <li><a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener">IEEE Xplore</a></li>
+            <li><a href="https://www.jstor.org/" target="_blank" rel="noopener">JSTOR</a></li>
+            <li><a href="https://iopscience.iop.org/" target="_blank" rel="noopener">IOP Journals</a></li>
+            <li><a href="https://link.springer.com/" target="_blank" rel="noopener">Springer LNCS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Open Access</h4>
+          <ul>
+            <li><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDLI</a></li>
+            <li><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a></li>
+            <li><a href="https://vidwan.inflibnet.ac.in/" target="_blank" rel="noopener">Vidwan</a></li>
+            <li><a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></li>
+            <li><a href="https://doaj.org/" target="_blank" rel="noopener">DOAJ</a></li>
+            <li><a href="https://nptel.ac.in/" target="_blank" rel="noopener">NPTEL</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Library</h4>
+          <ul>
+            <li><a href="pages/about-story.html">About</a></li>
+            <li><a href="pages/rules.html">Rules</a></li>
+            <li><a href="pages/lending.html">Lending Policy</a></li>
+            <li><a href="pages/events.html">News &amp; Events</a></li>
+            <li><a href="https://www.iiitb.ac.in/" target="_blank" rel="noopener">IIITB Main Site</a></li>
+            <li><a href="https://www.iiitb.ac.in/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-bottom"><span>© 2026 Library &amp; Information Centre, IIIT Bangalore · +91 80 4140
+          7777</span><span>library@iiitb.ac.in</span></div>
+    </div>
+  </footer>
+  <button id="scrollTop" aria-label="Back to top"><svg class="i">
+      <use href="#i-up" />
+    </svg></button>
+  <script src="app.js"></script>
+  <script src="chatbot.js"></script>
+</body>
 
-<section class="sec" id="faq"><div class="wrap"><div class="sec-head"><div><div class="sec-tag">Help</div><h2 class="sec-h">How do I…</h2></div></div><div class="faq"><details class="glass"><summary>Borrow or renew a book?</summary><div class="ans">Present your IIITB ID card at the circulation desk. Renew online via <a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC</a> or at the desk, provided no reservation is pending. <a href="pages/lending.html">See the lending policy →</a></div></details><details class="glass"><summary>Access e-resources from off campus?</summary><div class="ans">Faculty connect through the IIITB VPN; students use Shibboleth login and select “IIIT Bangalore”. <a href="pages/remote.html">Remote access details →</a></div></details><details class="glass"><summary>Submit my PhD thesis?</summary><div class="ans">Theses go to Shodhganga and the IIITB Institutional Repository before the degree is awarded. <a href="pages/thesis.html">Step-by-step guide →</a></div></details><details class="glass"><summary>Get a book or article we don’t have?</summary><div class="ans">Request it through Inter-Library Loan (3–7 working days) or Electronic Document Delivery (24–48 hours). <a href="pages/ill.html">Inter-library loan →</a></div></details><details class="glass"><summary>Check my thesis or manuscript for plagiarism?</summary><div class="ans">Send the document to the library; Turnitin or iThenticate reports are returned in 1–2 working days. <a href="pages/plagiarism.html">Plagiarism check →</a></div></details><details class="glass"><summary>Become a member as an alumnus or external user?</summary><div class="ans">Collect the application form, submit it with a photo and ID proof, pay the fee, and receive your card within 2 working days. <a href="pages/membership.html">Membership →</a></div></details><details class="glass"><summary>Get help with a literature search or citations?</summary><div class="ans">Walk in during library hours or email <a href="mailto:library@iiitb.ac.in">library@iiitb.ac.in</a>; we reply within 1 working day. <a href="pages/reference.html">Ask a librarian →</a></div></details></div></div></section>
-
-<section class="nl" aria-label="Library updates"><div class="wrap"><div><h3>Library updates &amp; alerts</h3><p>New arrivals, workshops, database trials and service updates.</p></div>
-  <form id="nlForm"><input type="email" id="nlEmail" placeholder="your.email@iiitb.ac.in" aria-label="Email address" required/><button type="submit">Subscribe</button></form></div></section>
-</main><footer><div class="wrap"><div class="ft-grid">
-  <div class="ft-brand"><div class="brand"><div class="brand-mark">IIITB</div><div class="brand-text"><strong>Library &amp; Information Centre</strong><span>IIIT Bangalore</span></div></div>
-    <p>Supporting academic excellence through curated resources, research services and information literacy. <em>Right information · Right time · Right format.</em></p>
-    <p style="margin-top:10px"><svg class="i"><use href="#i-pin"/></svg> 26/C, Electronics City Phase 1, Hosur Road, Bengaluru – 560 100</p>
-    <div class="ft-soc"><a href="https://www.facebook.com/IIITBofficial/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://twitter.com/iiitb_official" target="_blank" rel="noopener" aria-label="X">𝕏</a><a href="https://www.linkedin.com/school/iiit-bangalore/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://www.youtube.com/@IIITB_official" target="_blank" rel="noopener" aria-label="YouTube">▶</a></div></div>
-  <div><h4>E-Resources</h4><ul><li><a href="http://opac.iiitb.ac.in/" target="_blank" rel="noopener">OPAC (Koha)</a></li><li><a href="https://dl.acm.org/" target="_blank" rel="noopener">ACM Digital Library</a></li><li><a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener">IEEE Xplore</a></li><li><a href="https://www.jstor.org/" target="_blank" rel="noopener">JSTOR</a></li><li><a href="https://iopscience.iop.org/" target="_blank" rel="noopener">IOP Journals</a></li><li><a href="https://link.springer.com/" target="_blank" rel="noopener">Springer LNCS</a></li></ul></div>
-  <div><h4>Open Access</h4><ul><li><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDLI</a></li><li><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a></li><li><a href="https://vidwan.inflibnet.ac.in/" target="_blank" rel="noopener">Vidwan</a></li><li><a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></li><li><a href="https://doaj.org/" target="_blank" rel="noopener">DOAJ</a></li><li><a href="https://nptel.ac.in/" target="_blank" rel="noopener">NPTEL</a></li></ul></div>
-  <div><h4>Library</h4><ul><li><a href="pages/about-story.html">About</a></li><li><a href="pages/rules.html">Rules</a></li><li><a href="pages/lending.html">Lending Policy</a></li><li><a href="pages/events.html">News &amp; Events</a></li><li><a href="https://www.iiitb.ac.in/" target="_blank" rel="noopener">IIITB Main Site</a></li><li><a href="https://www.iiitb.ac.in/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li></ul></div>
-</div><div class="ft-bottom"><span>© 2026 Library &amp; Information Centre, IIIT Bangalore · +91 80 4140 7777</span><span>library@iiitb.ac.in</span></div></div></footer>
-<button id="scrollTop" aria-label="Back to top"><svg class="i"><use href="#i-up"/></svg></button>
-<script src="app.js"></script><script src="chatbot.js"></script></body></html>
+</html>

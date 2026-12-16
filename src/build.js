@@ -43,8 +43,7 @@ const NAV = [
   { t: 'Resources', cols: [
     { h: 'Catalogue & Print', items: [
       { t: 'OPAC Catalogue', d: 'Search the print collection', i: 'search', u: OPAC },
-      { t: 'Print Magazines', d: '24 subscribed titles', i: 'news', k: 'magazines' },
-      { t: 'Remote Access', d: 'VPN and Shibboleth', i: 'lock', k: 'remote' }] },
+      { t: 'Print Magazines', d: '24 subscribed titles', i: 'news', k: 'magazines' }] },
     { h: 'Subscribed E-Resources', items: [
       { t: 'ACM Digital Library', d: 'Computing journals', i: 'chip', u: 'https://dl.acm.org/' },
       { t: 'IEEE Xplore', d: 'CS & ECE journals', i: 'bolt', u: 'https://ieeexplore.ieee.org/' },
@@ -84,7 +83,7 @@ const NAV = [
     { h: 'Help', items: [
       { t: 'Ask a Librarian', d: 'Reference assistance', i: 'chat', k: 'reference' },
       { t: 'Library Orientation', d: 'Sessions each semester', i: 'cap', k: 'orientation' },
-      { t: 'Remote Access', d: 'Off-campus e-resources', i: 'lock', k: 'remote' }] }] },
+      { t: 'IIITB Off-Campus Access', d: 'Shibboleth / IdP login', i: 'globe', u: 'https://idp.iiitb.ac.in/' }] }] },
   { t: 'Research', cols: [
     { h: 'Research Support', items: [
       { t: 'Research Support', d: 'Search, metrics, journals', i: 'flask', k: 'research' },
@@ -101,7 +100,7 @@ const NAV = [
 // sidebar groups for inner pages
 const GROUPS = [
   { h: 'About the Library', keys: ['about-story', 'about-mission', 'team', 'rules', 'lending', 'membership', 'events'] },
-  { h: 'Resources', keys: ['eresources', 'magazines', 'remote'] },
+  { h: 'Resources', keys: ['eresources', 'magazines'] },
   { h: 'Repository', keys: ['ir', 'thesis'] },
   { h: 'Services', keys: ['circulation', 'ill', 'edd', 'reference', 'orientation'] },
   { h: 'Research', keys: ['research', 'citation', 'plagiarism', 'subjectguides', 'newsletter'] }
@@ -140,23 +139,15 @@ function head(title, inner, desc) {
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">${SPRITE}</svg>
 <div class="bg-blobs" aria-hidden="true"></div>
-<div class="topbar"><div class="wrap">
-  <div class="tb-l"><a href="tel:+918041407777">${ic('phone')}+91 80 4140 7777</a><a href="mailto:library@iiitb.ac.in">${ic('mail')}library@iiitb.ac.in</a></div>
-  <div class="tb-r"><a href="${OPAC}" target="_blank" rel="noopener">OPAC</a><a href="https://iiitb.irins.org/" target="_blank" rel="noopener">IRINS</a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga</a><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDLI</a><a href="https://www.iiitb.ac.in/" target="_blank" rel="noopener">IIITB Website ${ic('ext')}</a></div>
-</div></div>
-<header class="site glass"><div class="wrap nav-wrap">
-  <a href="${r}index.html" class="brand" aria-label="IIIT Bangalore Library – home"><div class="brand-mark">IIITB</div><div class="brand-text"><strong>Library &amp; Information Centre</strong><span>International Institute of Information Technology Bangalore</span></div></a>
-  <nav aria-label="Main"><ul class="nav-menu" id="navMenu">${nav(inner)}</ul></nav>
-  <button class="ham" id="hamBtn" aria-label="Open menu" aria-expanded="false">${ic('menu')}</button>
-</div></header>
-<div class="drawer" id="drawer"><div class="drawer-bg" data-close-drawer></div><div class="drawer-box" id="drawerBox" role="dialog" aria-label="Menu">${drawer(inner)}</div></div>`;
+<script src="${r}components/topbar.js"></script>
+<script src="${r}components/navbar.js"></script>`;
 }
 
 function foot(inner) {
   const r = rel(inner);
   const L = (t, u) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`;
   return `<footer><div class="wrap"><div class="ft-grid">
-  <div class="ft-brand"><div class="brand"><div class="brand-mark">IIITB</div><div class="brand-text"><strong>Library &amp; Information Centre</strong><span>IIIT Bangalore</span></div></div>
+  <div class="ft-brand"><div class="brand"><div class="brand-mark"><img src="${r}assets/IIITBlogo.png" alt="IIITB Logo" /></div><div class="brand-text"><strong>Library &amp; Information Centre</strong><span>IIIT Bangalore</span></div></div>
     <p>Supporting academic excellence through curated resources, research services and information literacy. <em>Right information · Right time · Right format.</em></p>
     <p style="margin-top:10px">${ic('pin')} 26/C, Electronics City Phase 1, Hosur Road, Bengaluru – 560 100</p>
     <div class="ft-soc"><a href="https://www.facebook.com/IIITBofficial/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://twitter.com/iiitb_official" target="_blank" rel="noopener" aria-label="X">𝕏</a><a href="https://www.linkedin.com/school/iiit-bangalore/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://www.youtube.com/@IIITB_official" target="_blank" rel="noopener" aria-label="YouTube">▶</a></div></div>

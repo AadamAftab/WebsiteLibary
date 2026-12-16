@@ -54,28 +54,16 @@ var PANELS = {
     <p>Meet the dedicated professionals who manage and operate the IIIT Bangalore Library &amp; Information Centre.</p>
     <div class="p-member-grid">
       <div class="p-member">
-        <div class="p-member-avatar">👨‍💼</div>
-        <h4>Akshay S.</h4>
-        <p>Associate Librarian &amp;<br>Examinations Office Coordinator</p>
-        <p style="margin-top:4px;font-size:.68rem;color:#9AA8C0">M.Lib. &amp; I.Sc., Ph.D. (LIS)</p>
+        <div class="p-member-avatar">👩‍💼</div>
+        <h4>Ramadevi S</h4>
+        <p>Librarian and Manager - Information Services</p>
+        <p style="margin-top:8px;font-size:.85rem"><a href="mailto:rama@iiitb.ac.in">✉️ rama@iiitb.ac.in</a></p>
       </div>
       <div class="p-member">
-        <div class="p-member-avatar" style="background:#3D8FD6">👩‍💼</div>
-        <h4>Library Assistant</h4>
-        <p>Circulation &amp; Technical Services</p>
-        <p style="margin-top:4px;font-size:.68rem;color:#9AA8C0">B.Lib. &amp; I.Sc.</p>
-      </div>
-      <div class="p-member">
-        <div class="p-member-avatar" style="background:#2E7CC4">👨‍💻</div>
-        <h4>Library Technician</h4>
-        <p>OPAC / Koha Administration</p>
-        <p style="margin-top:4px;font-size:.68rem;color:#9AA8C0">Technical Staff</p>
-      </div>
-      <div class="p-member">
-        <div class="p-member-avatar" style="background:#0B4A7A">👩‍🏫</div>
-        <h4>Library Attendant</h4>
-        <p>Stack Maintenance &amp; Issue/Return</p>
-        <p style="margin-top:4px;font-size:.68rem;color:#9AA8C0">Support Staff</p>
+        <div class="p-member-avatar" style="background:#3D8FD6">👨‍💼</div>
+        <h4>Somashekhar T S</h4>
+        <p>Associate Librarian &amp; Archivist</p>
+        <p style="margin-top:8px;font-size:.85rem"><a href="mailto:soma@iiitb.ac.in">✉️ soma@iiitb.ac.in</a></p>
       </div>
     </div>
     <h3>Responsibilities</h3>
@@ -114,10 +102,10 @@ var PANELS = {
     <h3>Borrowing Privileges</h3>
     <table class="p-table">
       <tr><th>Patron Category</th><th>No. of Books</th><th>Loan Period</th></tr>
-      <tr><td>PhD / MS Research Scholar</td><td>6 books</td><td>30 days</td></tr>
-      <tr><td>M.Tech. Student</td><td>4 books</td><td>15 days</td></tr>
-      <tr><td>B.Tech. / iMTech Student</td><td>3 books</td><td>15 days</td></tr>
-      <tr><td>Faculty / Staff</td><td>8 books</td><td>30 days</td></tr>
+      <tr><td>PhD / MS Research Scholar</td><td>2 books</td><td>30 days</td></tr>
+      <tr><td>M.Tech. Student</td><td>2 books</td><td>7 days</td></tr>
+      <tr><td>B.Tech. / iMTech Student</td><td>2 books</td><td>7 days</td></tr>
+      <tr><td>Faculty / Staff</td><td>10 books</td><td>30 days</td></tr>
       <tr><td>External Member</td><td>2 books</td><td>15 days</td></tr>
     </table>
     <h3>Renewal</h3>
@@ -132,7 +120,7 @@ var PANELS = {
     <p>In case of loss or damage to a library book, the borrower must replace it with the same edition or pay the current market price of the book plus a processing fee of ₹ 50.</p>
     <h3>Reservations</h3>
     <p>Books currently on loan can be reserved via OPAC. The library will notify you when the book is available for collection.</p>
-    <div class="p-card"><h4>📌 Note</h4><p>Reference books, theses, dissertations, and periodicals are not issued for home loan. They are for in-library use only.</p></div>`
+    <div class="p-card p-note-live"><h4>📌 Note <span class="live-badge">Important</span></h4><p>Reference books, theses, dissertations, and periodicals are not issued for home loan. They are for in-library use only.</p></div>`
 },
 
 'membership': {
