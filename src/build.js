@@ -229,7 +229,6 @@ function home() {
 <main id="main">
 <section class="hero"><div class="wrap hero-grid">
   <div>
-    <div class="eyebrow">${ic('book')}Library &amp; Information Centre</div>
     <h1>Your gateway to <em>knowledge</em> and discovery</h1>
     <p class="hero-sub">Right information · Right time · Right format — serving every member of the IIITB community.</p>
     <div class="s-tabs" role="tablist" aria-label="Search scope">
