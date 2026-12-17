@@ -25,7 +25,7 @@ svg.i{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.8;st
   radial-gradient(700px 500px at 92% 55%,rgba(26,100,168,.28),transparent 70%),
   radial-gradient(500px 400px at 40% 95%,rgba(156,203,243,.55),transparent 70%),#E6EFF8}
 body.home{background:#fff}
-body.home .bg-blobs{display:none}
+body.home .bg-blobs{background:url(assets/iiitb-logo-new.webp) center/min(520px,75vw) no-repeat transparent;opacity:.12;pointer-events:none}
 
 /* glass */
 .glass{background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:var(--sh),inset 0 1px 0 rgba(255,255,255,.85)}
@@ -177,6 +177,8 @@ section.sec{padding:64px 0}
 .svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:14px}
 .svc{border-radius:var(--r);padding:16px;display:flex;gap:14px;align-items:center;transition:transform .18s,box-shadow .18s,background .18s}
 .svc:hover{transform:translateY(-4px);box-shadow:var(--sh2);background:rgba(255,255,255,.82)}
+.svc .tico{width:48px;height:48px;padding:6px;background:#fff;border-radius:12px}
+.svc .tico img{width:100%;height:100%;object-fit:contain;display:block}
 .svc h3{font-size:1rem;color:var(--blue-d);line-height:1.25;margin-bottom:1px}
 .svc p{font-size:.85rem;color:var(--muted);line-height:1.35}
 .svc[hidden]{display:none}
